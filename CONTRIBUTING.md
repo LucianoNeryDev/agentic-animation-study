@@ -15,7 +15,7 @@ Do not commit generated output: `previews/`, `renders/`, `.blend` files and `bak
 
 ## Media
 
-Keep committed media reasonably small: H.264 at CRF 18-20 for video, JPEG at quality 3 for images.
+Keep committed media reasonably small: H.264 at CRF 23-24 with `-preset slow` for video, JPEG at quality 3 for images.
 
 ## Documentation
 
