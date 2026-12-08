@@ -1,6 +1,6 @@
 # Agentic Animation Study
 
-Which frameworks let an AI coding agent make animation on its own, and how should that agent work? This repository is the full study: the framework research, the agent skill it produced, the installs and smoke tests, and three rounds of showcase animations, later repeated for a fifth framework, each written, rendered and checked by a coding agent following that skill.
+Which frameworks let an AI coding agent create animation on its own, and how should that agent work? This repository is the full study: the framework research, the agent skill it produced, the installs and smoke tests, and three rounds of showcase animations, later repeated for a fifth framework, each written, rendered and checked by a coding agent following that skill.
 
 [![Warrior vs Dragon, Godot 2D](docs/images/warrior-dragon-godot.jpg)](media/warrior-dragon-godot.mp4)
 
